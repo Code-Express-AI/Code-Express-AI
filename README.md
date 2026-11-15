@@ -18,4 +18,3 @@ Now I show how to connect AI to the systems businesses already run without openi
 - [Newsletter](https://codeexpress.ai/#newsletter), about every two weeks. Sign up and get the checklist *Before you expose a legacy database to an AI agent*.
 - Being asked to put AI in front of a production database? [Book a free 30-minute call](https://codeexpress.ai/#contact).
 - [YouTube](https://www.youtube.com/@CodeExpressAI) · [codeexpress.ai](https://codeexpress.ai) · [X](https://x.com/CodeExpressAI)
-```
