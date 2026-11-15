@@ -1,16 +1,14 @@
-## Hi there 👋
+# Code Express AI
 
-<!--
-**Code-Express-AI/Code-Express-AI** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Real business systems, built on camera.
 
-Here are some ideas to get you started:
+I'm Liam Grossmann. I've spent 35 years building business software, most of it for banks and trading firms: risk systems for Barclays Capital, Credit Suisse and Merrill Lynch, and the gilt and T-bill auction system for the UK Debt Management Office.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Now I show how to connect AI to the systems businesses already run without opening new security holes. Each series is a working system with the code here and the reasoning on YouTube.
+
+## Series
+
+| Series | Code | Videos |
+|---|---|---|
+| Secure AI access to SQL Server: an MCP server in C# / .NET | [trading-mcp-dotnet](https://github.com/Code-Express-AI/trading-mcp-dotnet) | [Playlist](https://www.youtube.com/playlist?list=PLFr-B9xaK7-Q) |
+| Secure MCP + RAG in Python with PostgreSQL and pgvector | Coming soon | Starts Nov 23 |
