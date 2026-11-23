@@ -11,10 +11,10 @@ Now I show how to connect AI to the systems businesses already run without openi
 | Series | Code | Videos |
 |---|---|---|
 | Secure AI access to SQL Server: an MCP server in C# / .NET | [trading-mcp-dotnet](https://github.com/Code-Express-AI/trading-mcp-dotnet) | [Playlist](https://www.youtube.com/playlist?list=PLFr-B9xaK7-Q) |
-| Secure MCP + RAG in Python with PostgreSQL and pgvector | Coming soon | Starts Nov 23 |
+| Secure MCP + RAG in Python with PostgreSQL and pgvector | [insurance-mcp-python](https://github.com/Code-Express-AI/insurance-mcp-python) | [Video 1](https://www.youtube.com/watch?v=C_sVzfGa9sc) |
 
 ## Stay in touch
 
-- [Newsletter](https://codeexpress.ai/#newsletter), about every two weeks. Sign up and get the checklist *Before you expose a legacy database to an AI agent*.
+- [Newsletter](https://codeexpress.ai/#newsletter), about every two weeks. Sign up and get the checklist *Before you point an AI agent at your company's data*.
 - Being asked to put AI in front of a production database? [Book a free 30-minute call](https://codeexpress.ai/#contact).
 - [YouTube](https://www.youtube.com/@CodeExpressAI) · [codeexpress.ai](https://codeexpress.ai) · [X](https://x.com/CodeExpressAI)
