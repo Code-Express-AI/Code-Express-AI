@@ -11,7 +11,7 @@ Now I show how to connect AI to the systems businesses already run without openi
 | Series | Code | Videos |
 |---|---|---|
 | Secure AI access to SQL Server: an MCP server in C# / .NET | [trading-mcp-dotnet](https://github.com/Code-Express-AI/trading-mcp-dotnet) | [Playlist](https://www.youtube.com/playlist?list=PLFr-B9xaK7-Q) |
-| Secure MCP + RAG in Python with PostgreSQL and pgvector | [insurance-mcp-python](https://github.com/Code-Express-AI/insurance-mcp-python) | [Video 1](https://www.youtube.com/watch?v=C_sVzfGa9sc) |
+| Secure MCP + RAG in Python with PostgreSQL and pgvector | [insurance-mcp-python](https://github.com/Code-Express-AI/insurance-mcp-python) | [Playlist](https://www.youtube.com/playlist?list=PLMNloabBsI9k)) |
 
 ## Stay in touch
 
